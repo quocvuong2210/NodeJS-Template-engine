@@ -1,0 +1,33 @@
+{
+  "name": "hoc_nodejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "nodemon --inspect src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quocvuong2210/HocNodeJS.git"
+  },
+  "keywords": [
+    "blog",
+    "f8",
+    "nodejs"
+  ],
+  "author": "vuongqv",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/quocvuong2210/HocNodeJS/issues"
+  },
+  "homepage": "https://github.com/quocvuong2210/HocNodeJS#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.4"
+  },
+  "devDependencies": {
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.14"
+  }
+}
